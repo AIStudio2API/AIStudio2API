@@ -36,30 +36,6 @@
 
 **三步开始使用**：下载 Releases 并启动 → 在“账户”页添加 Google 账户 → 点击“启动服务”，把 `http://127.0.0.1:2048` 作为 OpenAI、Anthropic 或 Gemini 客户端的 Base URL
 
-## 🧩 Google 反代全家桶
-
-三个项目分别接入 AI Studio、Gemini 网页版与 Antigravity，把各自的模型转为 OpenAI、Anthropic 与 Gemini 兼容接口，供 Claude Code、Codex 等 Agent 客户端和 SillyTavern 等酒馆前端使用。
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <p align="center"><img src="build/appicon.png" width="72" alt="AIStudio2API"><br>
-      <b>AIStudio&shy;2API</b></p>
-      官方 WAA proof 由 Camou&shy;fox 或进程内 Spider&shy;Monkey 生成，账户像在官网一样对话
-    </td>
-    <td width="33%" valign="top">
-      <p align="center"><img src="internal/desktop/icon.png" width="72" alt="Gemini-Web2API"><br>
-      <b>Gemini-Web&shy;2API</b></p>
-      账户从本机 Chrome 一键导入，运行时只走纯 HTTP，未登录也能用访客会话
-    </td>
-    <td width="33%" valign="top">
-      <p align="center"><img src="internal/desktop/icon.png" width="72" alt="Antigravity2API"><br>
-      <b>Antigravity&shy;2API</b></p>
-      只模拟官方 Windows 客户端，TLS、请求信封与伴随请求逐字段一致
-    </td>
-  </tr>
-</table>
-
 ---
 
 ## 核心能力
