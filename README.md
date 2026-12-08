@@ -2,6 +2,12 @@
 
 # AI Studio to OpenAI, Anthropic & Gemini Compatible API
 
+<p align="center">
+  <a href="README.md">中文</a>
+  &nbsp;|&nbsp;
+  <a href="README_en.md"><b>English</b></a>
+</p>
+
 <p>
   <b>一个基于 Go 的高性能代理服务</b><br>
   将 Google AI Studio 网页协议转换为 OpenAI、Responses、Anthropic 和 Gemini 兼容 API
